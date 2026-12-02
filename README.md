@@ -25,6 +25,7 @@ I'm currently working at Crowd Sense Sdn. Bhd. as an **Software Developer**, wit
 
 ### 🚀 Current Focus  
 - 🌱 Learning **Erlang** and **SRE tools** (Kubernetes, Docker)  
+- ⚛️ Exploring **quantum computing** (Qiskit, Q#) and **high-performance computing**  
 - 👯 Looking to collaborate on **Cloud**, **Erlang-based projects**, or **distributed systems**  
 - 💬 Ask me about **Erlang**, **SRE practices**, or **cloud computing**
 
@@ -59,6 +60,10 @@ I'm currently working at Crowd Sense Sdn. Bhd. as an **Software Developer**, wit
   <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square" alt="JavaScript" style="margin: 5px;">
   <img src="https://img.shields.io/badge/-Jupyter%20Notebook-F37626?logo=jupyter&logoColor=white&style=flat-square" alt="Jupyter" style="margin: 5px;">
   <img src="https://img.shields.io/badge/-Dart-0175C2?logo=dart&logoColor=white&style=flat-square" alt="Dart" style="margin: 5px;">
+  <img src="https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square" alt="TypeScript" style="margin: 5px;">
+  <img src="https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black&style=flat-square" alt="React" style="margin: 5px;">
+  <img src="https://img.shields.io/badge/-Elixir-4B275F?logo=elixir&logoColor=white&style=flat-square" alt="Elixir" style="margin: 5px;">
+  <img src="https://img.shields.io/badge/-Erlang-A90533?logo=erlang&logoColor=white&style=flat-square" alt="Erlang" style="margin: 5px;">
 </div>
 
 ---
@@ -76,6 +81,14 @@ I'm currently working at Crowd Sense Sdn. Bhd. as an **Software Developer**, wit
 
 4. **[Learn Flutter](https://github.com/auth-Afham/Learn-Flutter)**  
    A showcase of my journey learning Flutter, including projects and hands-on experiments.
+
+5. **[Learn-Quantum](https://github.com/auth-Afham/Learn-Quantum)** and **[quantum-learning](https://github.com/auth-Afham/quantum-learning)**  
+   Learning quantum computing with Q#, Qiskit and Jupyter notebooks, plus a React + TypeScript + Three.js app for interactive 3D visualization.
+
+6. **[Learn-SRE](https://github.com/auth-Afham/Learn-SRE)** and **[Learn-BEAM-Lang](https://github.com/auth-Afham/Learn-BEAM-Lang)**  
+   Hands-on Site Reliability Engineering (Terraform, Docker, Go) and Erlang/Elixir on the BEAM.
+
+7. **Full-stack tech stack starters**: [MERN](https://github.com/auth-Afham/mern-app), [MEAN](https://github.com/auth-Afham/mean-stack-app), [Django + React](https://github.com/auth-Afham/django-react), [Spring Boot + React](https://github.com/auth-Afham/springboot-react), [ASP.NET + React](https://github.com/auth-Afham/aspnet-react), [Ruby on Rails](https://github.com/auth-Afham/ruby-on-rails) and [Go + Vue/React](https://github.com/auth-Afham/go-vue-react).
 
 ---
 
