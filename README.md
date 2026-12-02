@@ -70,25 +70,28 @@ I'm currently working at Crowd Sense Sdn. Bhd. as an **Software Developer**, wit
 
 ## 📌 Featured Projects  
 
-1. **[AI-Afham Chatbot](https://github.com/auth-Afham/AI-Afham-Chatbot)**  
+1. **[Space Stress Test](https://github.com/auth-Afham/space-stress-test)** ([live demo](https://space-stress-test.pages.dev))  
+   Space-engineering challenges (satellites, rovers, beams, Mars rotorcraft) on tested Python solvers, a FastAPI backend with a key-protected CRUD admin, and CI/CD to Cloudflare Pages and Render.
+
+2. **[AI-Afham Chatbot](https://github.com/auth-Afham/AI-Afham-Chatbot)**  
    A simple and customizable chatbot web application powered by Google's Generative AI.
 
-2. **[FYP-MaliciousURLsDetection](https://github.com/auth-Afham/FYP-MaliciousURLsDetection)**  
+3. **[FYP-MaliciousURLsDetection](https://github.com/auth-Afham/FYP-MaliciousURLsDetection)**  
    A comprehensive final-year project for detecting malicious URLs using machine learning techniques.
 
-3. **[My-Alpaca-Trading](https://github.com/auth-Afham/My-Alpaca-Trading)**  
+4. **[My-Alpaca-Trading](https://github.com/auth-Afham/My-Alpaca-Trading)**  
    Automates leveraged ETF trading using the Alpaca API with advanced monitoring and analysis.
 
-4. **[Learn Flutter](https://github.com/auth-Afham/Learn-Flutter)**  
+5. **[Learn Flutter](https://github.com/auth-Afham/Learn-Flutter)**  
    A showcase of my journey learning Flutter, including projects and hands-on experiments.
 
-5. **[Learn-Quantum](https://github.com/auth-Afham/Learn-Quantum)** and **[quantum-learning](https://github.com/auth-Afham/quantum-learning)**  
+6. **[Learn-Quantum](https://github.com/auth-Afham/Learn-Quantum)** and **[quantum-learning](https://github.com/auth-Afham/quantum-learning)**  
    Learning quantum computing with Q#, Qiskit and Jupyter notebooks, plus a React + TypeScript + Three.js app for interactive 3D visualization.
 
-6. **[Learn-SRE](https://github.com/auth-Afham/Learn-SRE)** and **[Learn-BEAM-Lang](https://github.com/auth-Afham/Learn-BEAM-Lang)**  
+7. **[Learn-SRE](https://github.com/auth-Afham/Learn-SRE)** and **[Learn-BEAM-Lang](https://github.com/auth-Afham/Learn-BEAM-Lang)**  
    Hands-on Site Reliability Engineering (Terraform, Docker, Go) and Erlang/Elixir on the BEAM.
 
-7. **Full-stack tech stack starters**: [MERN](https://github.com/auth-Afham/mern-app), [MEAN](https://github.com/auth-Afham/mean-stack-app), [Django + React](https://github.com/auth-Afham/django-react), [Spring Boot + React](https://github.com/auth-Afham/springboot-react), [ASP.NET + React](https://github.com/auth-Afham/aspnet-react), [Ruby on Rails](https://github.com/auth-Afham/ruby-on-rails) and [Go + Vue/React](https://github.com/auth-Afham/go-vue-react).
+8. **Full-stack tech stack starters**: [MERN](https://github.com/auth-Afham/mern-app), [MEAN](https://github.com/auth-Afham/mean-stack-app), [Django + React](https://github.com/auth-Afham/django-react), [Spring Boot + React](https://github.com/auth-Afham/springboot-react), [ASP.NET + React](https://github.com/auth-Afham/aspnet-react), [Ruby on Rails](https://github.com/auth-Afham/ruby-on-rails) and [Go + Vue/React](https://github.com/auth-Afham/go-vue-react).
 
 ---
 
